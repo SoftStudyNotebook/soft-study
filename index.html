@@ -197,7 +197,60 @@
 #marksPanel43 input[type=search]{width:100%;margin-top:8px}#marksPanel43 ol{margin:8px 0;padding-inline-start:24px}#marksPanel43 li{padding:4px}#marksPanel43 .jump43{border:0;background:transparent;text-align:start;cursor:pointer;color:#67465c}#marksPanel43 .del43{float:inline-end;font-size:12px}#marks43{background:#f3e2eb;color:#67465c;border:1px solid #d8becb;border-radius:9px;padding:7px}
 </style><style>
 #pagesPanel46:not([hidden]){display:block;background:#fff9fc;border:1px solid #e5cddc;padding:12px;border-radius:12px;color:#69465c}#pagesList46{padding-inline-start:24px;max-height:300px;overflow:auto}#pagesList46 li{display:flex;align-items:center;gap:8px;padding:8px;border-bottom:1px solid #eadce5}#pagesList46 button,#pagesClose46{font:inherit;background:white;color:#69465c;border:1px solid #d9bdcd;border-radius:8px;padding:6px 10px}#pagesList46 button:disabled{opacity:.35}#pagesList46 .pairName46{flex:1}
-</style><style>@media print{.printSheet img.printInk47{inset:0;width:100%;height:100%;z-index:1}.printSheet img.printPhoto47{inset:auto;object-fit:fill;z-index:2}.printSheet .printText{z-index:3}}</style><style>#library #newBook:not([hidden]),#library #createBook:not([hidden]){display:flex!important;visibility:visible!important;opacity:1!important;position:relative!important;z-index:2}#library #newBook[hidden],#library #createBook[hidden]{display:none!important}</style></head><body><section id="library"><header><h1>Soft Study</h1><span>המחברות שלי</span></header><main><button id="newBook" type="button" hidden>+ מחברת חדשה</button><form id="createBook" hidden><label for="bookName">שם המחברת</label><input id="bookName" type="text" autocomplete="off" maxlength="100" placeholder="למשל פסיכולוגיה"><button type="button" id="confirmBook">יצירה ופתיחה</button><button type="button" id="cancelBook">ביטול</button></form><button id="backupAll" type="button">גיבוי כל המחברות</button> <button id="shareAll36" type="button">שמירה לקבצים / שיתוף כל המחברות</button> <button id="restoreBackup" type="button">ייבוא גיבוי</button><input id="backupFile" type="file" accept=".json,application/json" hidden><p id="backupStatus" role="status"></p><p id="libraryStatus" role="status"></p><p id="ipadStatus" role="status" style="padding:8px;color:#654052">בדיקת טעינה...</p><div id="books"></div><button type="button" id="storage40">הגנה על השמירה המקומית</button><p id="storageStatus40" role="status"></p></main></section><section id="editor"><header><button id="wide" type="button">מסך מלא</button><button id="compact34" type="button" aria-pressed="false">הסתרת כלים</button><button id="home">חזרה למחברות</button><h1 id="title"></h1><button id="marks43" type="button" aria-expanded="false" aria-controls="marksPanel43">סימניות</button><button id="topics42" type="button" aria-expanded="false" aria-controls="topicsPanel42">תוכן עניינים</button><button id="subjects41" type="button" aria-expanded="false" aria-controls="subjectMenu41">מקצועות</button><button id="pages46" type="button" aria-expanded="false" aria-controls="pagesPanel46">סידור דפים</button><button id="add">+ דף חדש</button><button id="save">שמירה</button><button id="backupCurrent" type="button">גיבוי מחברת</button><button id="shareBackup36" type="button">שמירה לקבצים / שיתוף</button><button id="printBook" type="button">ייצוא ל-PDF</button><span id="message" role="status"></span></header><section id="pagesPanel46" hidden aria-label="סידור כפולות"><p>העבירי כפולת דפים קדימה או אחורה. הכתיבה, התמונות והסימניות נשארות עם הדפים.</p><ol id="pagesList46"></ol><p id="pagesStatus46" role="status"></p><button id="pagesClose46" type="button">סגירה</button></section><section id="marksPanel43" hidden aria-label="סימניות וחיפוש"><div><select id="markPage44" aria-label="עמוד לסימנייה"></select><button id="markCurrent43" type="button">סימון העמוד שנבחר</button><input id="markColor43" type="color" value="#efa9c7" aria-label="צבע סימנייה"><button id="marksClose43" type="button">סגירה</button></div><input id="search43" type="search" placeholder="חיפוש בטקסט ובנושאים" aria-label="חיפוש במחברת"><p id="marksStatus43" role="status"></p><ol id="marksList43"></ol></section><section id="topicsPanel42" hidden aria-label="תוכן עניינים"><div><input id="topicName42" maxlength="100" placeholder="שם הנושא" aria-label="שם הנושא"><select id="topicPage42" aria-label="מספר עמוד"></select><button id="topicAdd42" type="button">הוספה</button><button id="topicClose42" type="button">סגירה</button></div><p id="topicStatus42" role="status"></p><ol id="topicList42"></ol></section><nav id="subjectMenu41" aria-label="מעבר בין מקצועות" hidden></nav><div id="tools" aria-label="כלי כתיבה"><button type="button" id="addPhoto29">תמונה</button><input type="file" id="photoFile29" accept="image/*" hidden><button type="button" id="shape29">צורות</button><button type="button" id="select30" aria-pressed="false">בחירה והזזה</button><button type="button" id="copy30" hidden>שכפול</button><button type="button" id="delete30" hidden>מחיקת בחירה</button><button type="button" id="clear30" hidden>ביטול בחירה</button><select id="shapeKind29" aria-label="סוג צורה"><option value="line">קו / סרגל</option><option value="rect">מלבן</option><option value="ellipse">עיגול</option></select><div id="penGroup"><button type="button" data-tool="pen">✎ עט</button><label>סוג <select id="penType"><option value="ball">עט כדורי</option><option value="felt">עט טוש</option><option value="fountain">עט נובע</option></select></label><label>עובי <select id="inkWidth" aria-label="עובי עט"><option value="1">0.1</option><option value="2">0.2</option><option value="3" selected>0.3</option><option value="4">0.4</option><option value="5">0.5</option><option value="6">0.6</option><option value="7">0.7</option><option value="8">0.8</option><option value="9">0.9</option><option value="10">1.0</option><option value="11">1.1</option><option value="12">1.2</option><option value="13">1.3</option><option value="14">1.4</option><option value="15">1.5</option><option value="16">1.6</option><option value="17">1.7</option><option value="18">1.8</option><option value="19">1.9</option><option value="20">2.0</option></select></label><label><input id="inkColor" type="color" value="#563b58" aria-label="צבע עט"></label></div><div id="highGroup"><button type="button" data-tool="high">מרקר</button><div id="highSettings">
+</style><style>@media print{.printSheet img.printInk47{inset:0;width:100%;height:100%;z-index:1}.printSheet img.printPhoto47{inset:auto;object-fit:fill;z-index:2}.printSheet .printText{z-index:3}}</style><style>#library #newBook:not([hidden]),#library #createBook:not([hidden]){display:flex!important;visibility:visible!important;opacity:1!important;position:relative!important;z-index:2}#library #newBook[hidden],#library #createBook[hidden]{display:none!important}</style><style id="focus56">
+#editor.compact34 header{display:flex;flex-wrap:nowrap;align-items:center;overflow:hidden;min-height:42px;padding:4px 6px;gap:5px}
+#editor.compact34 header>*{display:none!important}
+#editor.compact34 header #compact34,#editor.compact34 header #lock56,#editor.compact34 header #home{display:inline-flex!important;flex:0 0 auto;font-size:13px;padding:6px 8px}
+#editor.compact34 header #title{display:block!important;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px;margin:0}
+#editor.compact34 #scroll{height:calc(100dvh - 52px)!important;max-height:none!important}
+#lock56{background:#e5d5ec;white-space:nowrap}
+#lock56[aria-pressed="false"]{background:#f7f2f6}
+</style><style>
+#editor.vertical57 #scroll .spread{display:flex!important;flex-direction:column!important;gap:18px!important;width:var(--spread-width,100%)!important;max-width:none!important;padding:8px 12px 28px!important;box-sizing:border-box}
+#editor.vertical57 .spread .sheet{width:100%!important;aspect-ratio:1/1.414!important;min-height:0!important;border-radius:7px!important;box-shadow:0 2px 8px #6b52652b!important;flex:none!important}
+#editor.vertical57 .spread .spiral{display:none!important}
+#editor.vertical57 #scroll{overflow:auto}
+#editor.compact34 header #layout57{display:none!important}
+#layoutNew57{min-height:42px;border:1px solid #d5bfd0;border-radius:8px;background:#fff;padding:8px;font-size:16px}
+</style><style>
+#paperPanel58{position:relative;z-index:6;background:#fff9fc;border:1px solid #dec5d6;border-radius:12px;padding:12px;margin:6px auto;max-width:850px;display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+#paperPanel58[hidden]{display:none!important}#paperPanel58 label{display:flex;align-items:center;gap:6px}#paperPanel58 select,#paperPanel58 button{font:inherit;border:1px solid #d9bdcd;border-radius:8px;background:white;padding:7px}#paperStatus58{width:100%;margin:0;color:#76566b}
+#editor.compact34 header #paper58{display:none!important}
+</style>
+<style>
+#scrollStream{display:none}
+#editor.vertical57 #scroll>.spread{display:none!important}
+#editor.vertical57 #scrollStream{display:flex;flex-direction:column;gap:18px;width:min(94%,760px);margin:0 auto;padding:12px 0 60px;direction:ltr}
+.streamPage{position:relative;isolation:isolate;width:100%;aspect-ratio:1200/2640;background:#fffdfb;border:1px solid #e6dce2;border-radius:8px;overflow:hidden;box-shadow:0 3px 12px #49384a18;direction:rtl}
+.streamInk{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:4}
+.streamNotes{position:absolute;inset:0;padding:5% 7%;white-space:pre-wrap;overflow-wrap:anywhere;outline:none;font:20px/37px system-ui;direction:rtl;z-index:3}
+.streamBox{position:absolute;box-sizing:border-box;z-index:5;resize:both;overflow:auto;min-width:15%;min-height:4%;border:1px dashed transparent;background:transparent;color:#302936;padding:2px;white-space:pre-wrap;direction:rtl}
+.streamBox:focus{border-color:#b9aec9;background:#fffdfb;outline:none}
+.streamPhoto{position:absolute;object-fit:contain;z-index:2;pointer-events:none}
+.streamPage.drawing .streamNotes,.streamPage.drawing .streamBox{pointer-events:none}
+#editor.vertical57 #scroll{overflow:auto;overscroll-behavior:contain}
+</style>
+
+<style>
+.streamPhotoFrame{position:absolute;z-index:2;box-sizing:border-box;pointer-events:none}
+.streamPhotoFrame .streamPhoto{position:static;display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.streamPhotoFrame .photoControl{display:none;position:absolute;z-index:7;width:30px;height:30px;padding:0;border-radius:7px;background:#fffafc;border:1px solid #b88aa8;color:#563b58;touch-action:none;pointer-events:auto;line-height:1}
+.streamPhotoFrame .move{top:0;right:0;cursor:move}
+.streamPhotoFrame .resize{bottom:0;left:0;cursor:nwse-resize}
+.streamPhotoFrame .delete{top:0;left:0}
+.streamPage:not(.drawing) .streamPhotoFrame:focus-within{outline:1px dashed #b88aa8}
+.streamPage:not(.drawing) .streamPhotoFrame .photoControl{display:block}
+</style>
+</head><body><section id="library"><header><h1>Soft Study</h1><span>המחברות שלי</span></header><main><button id="newBook" type="button" hidden>+ מחברת חדשה</button><form id="createBook" hidden><label for="bookName">שם המחברת</label><input id="bookName" type="text" autocomplete="off" maxlength="100" placeholder="למשל פסיכולוגיה"><label for="layoutNew57">סוג מחברת</label><select id="layoutNew57"><option value="spiral">מחברת ספירלה</option><option value="vertical">מחברת גלילה למטה</option></select><button type="button" id="confirmBook">יצירה ופתיחה</button><button type="button" id="cancelBook">ביטול</button></form><button id="backupAll" type="button">גיבוי כל המחברות</button> <button id="shareAll36" type="button">שמירה לקבצים / שיתוף כל המחברות</button> <button id="restoreBackup" type="button">ייבוא גיבוי</button><input id="backupFile" type="file" accept=".json,application/json" hidden><p id="backupStatus" role="status"></p><p id="libraryStatus" role="status"></p><p id="ipadStatus" role="status" style="padding:8px;color:#654052">בדיקת טעינה...</p><div id="books"></div><button type="button" id="storage40">הגנה על השמירה המקומית</button><p id="storageStatus40" role="status"></p></main></section><section id="editor"><header><button id="paper58" type="button" aria-expanded="false" aria-controls="paperPanel58">עיצוב הדף</button><button id="layout57" type="button" aria-pressed="false">מחברת גלילה למטה</button><button id="wide" type="button">מסך מלא</button><button id="lock56" type="button" aria-pressed="true" title="נעילת מיקום הדף">🔒 דף נעול</button><button id="compact34" type="button" aria-pressed="false">הסתרת כלים</button><button id="home">חזרה למחברות</button><h1 id="title"></h1><button id="marks43" type="button" aria-expanded="false" aria-controls="marksPanel43">סימניות</button><button id="topics42" type="button" aria-expanded="false" aria-controls="topicsPanel42">תוכן עניינים</button><button id="subjects41" type="button" aria-expanded="false" aria-controls="subjectMenu41">מקצועות</button><button id="pages46" type="button" aria-expanded="false" aria-controls="pagesPanel46">סידור דפים</button><button id="streamPagesNext" type="button" aria-expanded="false" aria-controls="streamPagesPanel">דפים במחברת הגלילה</button><button id="add">+ דף חדש</button><button id="save">שמירה</button><button id="backupCurrent" type="button">גיבוי מחברת</button><button id="shareBackup36" type="button">שמירה לקבצים / שיתוף</button><button id="printBook" type="button">ייצוא ל-PDF</button><span id="message" role="status"></span></header><section id="paperPanel58" hidden dir="rtl" aria-label="עיצוב הדף">
+<strong>עיצוב הדף</strong>
+<label>על איזה דף?
+<select id="paperTarget58"><option value="right">דף ראשון בתצוגה</option><option value="left">דף שני בתצוגה</option><option value="all">כל המחברת</option></select></label>
+<label>סוג דף
+<select id="paperType58"><option value="plain">חלק</option><option value="lines">שורות</option><option value="grid">משבצות</option><option value="dots">נקודות</option></select></label>
+<label>צבע רקע <input type="color" id="paperColor58" value="#fffdfb"></label>
+<label>מרווח <input type="range" id="paperGap58" min="18" max="64" value="36"><output id="paperGapValue58">36</output></label>
+<button id="paperApply58" type="button">החלפת הרקע ושמירה</button><button id="paperClose58" type="button">סגירה</button>
+<p id="paperStatus58" role="status"></p></section><section id="pagesPanel46" hidden aria-label="סידור עמודים"><p>העבירי כפולת דפים קדימה או אחורה. הכתיבה, התמונות והסימניות נשארות עם הדפים.</p><ol id="pagesList46"></ol><p id="pagesStatus46" role="status"></p><button id="pagesClose46" type="button">סגירה</button></section><section id="marksPanel43" hidden aria-label="סימניות וחיפוש"><div><select id="markPage44" aria-label="עמוד לסימנייה"></select><button id="markCurrent43" type="button">סימון העמוד שנבחר</button><input id="markColor43" type="color" value="#efa9c7" aria-label="צבע סימנייה"><button id="marksClose43" type="button">סגירה</button></div><input id="search43" type="search" placeholder="חיפוש בטקסט ובנושאים" aria-label="חיפוש במחברת"><p id="marksStatus43" role="status"></p><ol id="marksList43"></ol></section><section id="topicsPanel42" hidden aria-label="תוכן עניינים"><div><input id="topicName42" maxlength="100" placeholder="שם הנושא" aria-label="שם הנושא"><select id="topicPage42" aria-label="מספר עמוד"></select><button id="topicAdd42" type="button">הוספה</button><button id="topicClose42" type="button">סגירה</button></div><p id="topicStatus42" role="status"></p><ol id="topicList42"></ol></section><nav id="subjectMenu41" aria-label="מעבר בין מקצועות" hidden></nav><div id="tools" aria-label="כלי כתיבה"><button type="button" id="addPhoto29">תמונה</button><input type="file" id="photoFile29" accept="image/*" hidden><button type="button" id="shape29">צורות</button><button type="button" id="select30" aria-pressed="false">בחירה והזזה</button><button type="button" id="copy30" hidden>שכפול</button><button type="button" id="delete30" hidden>מחיקת בחירה</button><button type="button" id="clear30" hidden>ביטול בחירה</button><select id="shapeKind29" aria-label="סוג צורה"><option value="line">קו / סרגל</option><option value="rect">מלבן</option><option value="ellipse">עיגול</option></select><div id="penGroup"><button type="button" data-tool="pen">✎ עט</button><label>סוג <select id="penType"><option value="ball">עט כדורי</option><option value="felt">עט טוש</option><option value="fountain">עט נובע</option></select></label><label>עובי <select id="inkWidth" aria-label="עובי עט"><option value="1">0.1</option><option value="2">0.2</option><option value="3" selected>0.3</option><option value="4">0.4</option><option value="5">0.5</option><option value="6">0.6</option><option value="7">0.7</option><option value="8">0.8</option><option value="9">0.9</option><option value="10">1.0</option><option value="11">1.1</option><option value="12">1.2</option><option value="13">1.3</option><option value="14">1.4</option><option value="15">1.5</option><option value="16">1.6</option><option value="17">1.7</option><option value="18">1.8</option><option value="19">1.9</option><option value="20">2.0</option></select></label><label><input id="inkColor" type="color" value="#563b58" aria-label="צבע עט"></label></div><div id="highGroup"><button type="button" data-tool="high">מרקר</button><div id="highSettings">
 <label>עובי <select id="highSize" aria-label="עובי מרקר"><option value="4">1 - דק</option><option value="8">2</option><option value="13">3</option><option value="18" selected>4</option><option value="24">5 - בינוני</option><option value="31">6</option><option value="39">7</option><option value="48">8 - רחב מאוד</option></select></label><span id="highWidthPreview" aria-hidden="true"></span>
 <div class="highPalette"><button type="button" id="highColorButton" aria-expanded="false" aria-label="צבע המרקר"><span id="highSwatch"></span></button><div id="highColors" hidden><strong>צבעי מרקר</strong><div id="highGrid"></div><label>צבע מותאם <input id="highCustom" type="color" value="#d990ad"></label></div></div>
 <label id="straightHighLabel"><input type="checkbox" id="straightHigh"> קו ישר</label></div></div><button type="button" data-tool="erase">מחק רגיל</button><button type="button" data-tool="strokeErase">מחק קו שלם</button><label id="eraserSettings" hidden>גודל מחק <select id="eraserSize"><option value="8">1 - קטן מאוד</option><option value="16">2 - קטן</option><option value="30" selected>3 - בינוני</option><option value="48">4 - גדול</option><option value="72">5 - גדול מאוד</option><option value="105">6 - ענק</option><option value="150">7 - ענק במיוחד</option></select></label><button type="button" data-tool="text" class="active">טקסט</button><label id="fontLabel">גופן <select id="textFont"><option value="system-ui">רגיל</option><option value="SoftAmatica">Amatica SC</option><option value="SoftYarden" disabled>Yarden - יש לטעון קובץ</option><option value="SoftGadi" disabled>Gadi Almog - יש לטעון קובץ</option><option value="Gveret Levin">גברת לוין - אינטרנט</option><option value="SoftSans">נקי - Noto Sans</option><option value="SoftSerif">ספר - Noto Serif</option><option value="SoftRashi">רש״י - מסורתי</option><option value="SoftMono">מכונת כתיבה</option><option value="SoftRounded">מעוגל</option><option value="Arial">אריאל</option><option value="David, serif">דוד</option><option value="Georgia">Georgia</option><option value="Courier New">Courier New</option></select></label><label id="textSizeLabel">גודל <input id="textSizeV24" type="number" min="10" max="48" step="1" value="20" aria-label="גודל כתב בפיקסלים"></label><button type="button" id="fontImportHelp">הוספת פונטים</button><span id="fontImportPanel" hidden><label>ירדן<input type="file" accept=".otf,.ttf,.woff,.woff2" data-userfont="SoftYarden"></label><label>גדי אלמוג<input type="file" accept=".otf,.ttf,.woff,.woff2" data-userfont="SoftGadi"></label><label>גברת לווין<input type="file" accept=".otf,.ttf,.woff,.woff2" data-userfont="Gveret Levin"></label><div id="builtInFontsV25"><strong>פונטים שכבר באפליקציה</strong><div id="builtInListV25"></div></div><label>הוספת פונט נוסף<input id="extraFontV25" type="file" accept=".otf,.ttf,.woff,.woff2"></label><small id="fontImportStatus" role="status"></small></span><button type="button" id="newTextBox">+ תיבת טקסט</button><button type="button" id="handMode" aria-pressed="false">✎ כתב יד מעוצב</button><button type="button" id="undoInk">↶ ביטול</button><button type="button" id="redoInk">↷ חזרה</button></div><div id="thumbs"></div><div class="nav"><button id="prev">הדפים הקודמים</button><span id="counter"></span><button id="next">הדפים הבאים</button></div><div id="zoomBar" aria-label="זום"><button id="zoomOut" aria-label="הקטנה">−</button><output id="zoomValue">100%</output><button id="zoomIn" aria-label="הגדלה">+</button><button id="zoomReset">100%</button><span dir="rtl">אצבע לגלילה, שתי אצבעות לזום</span></div><div id="scroll"><div class="spread"><div class="sheet left"><div id="left" class="notes" contenteditable="true" role="textbox" aria-label="דף שמאל"></div><span id="leftNo" class="pageNo"></span></div><div class="sheet right"><div id="right" class="notes" contenteditable="true" role="textbox" aria-label="דף ימין"></div><span id="rightNo" class="pageNo"></span></div><div class="spiral" id="spiral" aria-hidden="true"></div></div></div></section><section id="diagnostic35" style="max-width:900px;margin:16px auto;padding:12px;border:1px solid #d8becb;border-radius:12px;background:#fffafc">
@@ -257,7 +310,7 @@ recover40();
 document.getElementById('storage40').onclick=async()=>{try{if(!navigator.storage?.persist){status40('הדפדפן לא תומך בבקשת הגנה נוספת');return}const ok=await navigator.storage.persist();status40(ok?'הדפדפן אישר אחסון מוגן יותר':'הדפדפן לא אישר הגנה נוספת - מומלץ לייצא גיבוי')}catch(e){status40('לא ניתן לבקש הגנה נוספת במצב הזה')}};
 function save(){if(!book)return false;const ok=persist();$('message').textContent=ok?'נשמר בדפדפן':'השמירה בדפדפן אינה זמינה';return ok}
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&book)save()});
-function openBook(b){book=b;while(book.pages.length<2||book.pages.length%2)book.pages.push({text:''});const saved=Number.isInteger(b.lastSpread41)?b.lastSpread41:0;index=Math.max(0,Math.min(saved-saved%2,book.pages.length-2));$('library').style.display='none';$('editor').style.display='block';$('title').textContent=b.name;show()}
+function openBook(b){book=b;while(book.layout57==='vertical'?book.pages.length<1:(book.pages.length<2||book.pages.length%2))book.pages.push({text:''});const saved=Number.isInteger(b.lastSpread41)?b.lastSpread41:0;index=Math.max(0,Math.min(saved-saved%2,Math.max(0,book.pages.length-2)));$('library').style.display='none';$('editor').style.display='block';$('title').textContent=b.name;show()}
 let extraSlots38=0;
 try{extraSlots38=Math.max(0,Math.min(100,Number(localStorage.getItem('softstudy-slots39'))||0))}catch(e){}
 const subjectColors38=['#f4d6a0','#ef9dbd','#a9d5f3','#f2d9a9','#e99ab6','#d6c4ef','#f3d99c','#e3e7eb','#d6c2f1','#f4e4a9','#a98aa6','#c9b5db','#eea9c2','#b9d7ee'];
@@ -287,7 +340,7 @@ function library(){
  }
  const more=document.createElement('button');more.type='button';more.className='more38';more.textContent='+ עוד מקומות למקצועות';more.onclick=()=>{extraSlots38=Math.min(100,extraSlots38+2);try{localStorage.setItem('softstudy-slots39',String(extraSlots38))}catch(e){}library()};$('books').append(more)
 }
-function show(){ if(zoomSpread&&zoomScroll){zoomSpread.style.setProperty('--spread-width',Math.round(zoomScroll.clientWidth*notebookZoom)+'px')} renderBoxes(); for(const side of ['left','right']){const pg=book.pages[pageNum(side)];$(side).textContent=pg.directText??(pg.boxes?.length?'':pg.text||'');} setTool(tool);$('rightNo').textContent=index+1;$('leftNo').textContent=index+2;$('counter').textContent='דפים '+(index+1)+'-'+(index+2)+' מתוך '+book.pages.length;$('prev').disabled=index===0;$('next').disabled=index+2>=book.pages.length;$('thumbs').replaceChildren();for(let i=0;i<book.pages.length;i+=2){const b=document.createElement('button');b.className='thumb'+(i===index?' active':'');b.textContent=(i+1)+'-'+(i+2);b.onclick=()=>go(i);$('thumbs').append(b)}window.scrollTo(0,0);paintAll()}
+function show(){ if(zoomSpread&&zoomScroll){zoomSpread.style.setProperty('--spread-width',Math.round(zoomScroll.clientWidth*notebookZoom)+'px')} renderBoxes(); for(const side of ['left','right']){const pg=book.pages[pageNum(side)]||{};$(side).textContent=pg.directText??(pg.boxes?.length?'':pg.text||'');} setTool(tool);$('rightNo').textContent=index+1;$('leftNo').textContent=index+2;$('counter').textContent='דפים '+(index+1)+'-'+(index+2)+' מתוך '+book.pages.length;$('prev').disabled=index===0;$('next').disabled=index+2>=book.pages.length;$('thumbs').replaceChildren();for(let i=0;i<book.pages.length;i+=2){const b=document.createElement('button');b.className='thumb'+(i===index?' active':'');b.textContent=(i+1)+'-'+(i+2);b.onclick=()=>go(i);$('thumbs').append(b)}window.scrollTo(0,0);paintAll()}
 function go(i){if(!book||i<0||i+1>=book.pages.length)return;save();index=i;book.lastSpread41=i;persist();show()}
 $('wide').addEventListener('click',async()=>{try{if(document.fullscreenElement){await document.exitFullscreen()}else if(document.documentElement.requestFullscreen){await document.documentElement.requestFullscreen()}else{$('message').textContent='פתחי את הקובץ בלשונית דפדפן מלאה'}}catch(e){$('message').textContent='מסך מלא לא זמין כאן - פתחי בלשונית מלאה'}});
 $('newBook').addEventListener('click',()=>{$('createBook').hidden=false;$('createBook').style.display='flex';$('newBook').hidden=true;$('newBook').style.display='none';$('bookName').focus()});
@@ -296,7 +349,7 @@ function createNewBook(){
  const form=$('createBook');
  if(book||form.hidden||$('library').style.display==='none')return;
  const n=$('bookName').value.trim()||'מחברת חדשה';
- const b={name:n,pages:[{text:''},{text:''}]};
+ const b={name:n,layout57:$('layoutNew57').value,pages:[{text:''},{text:''}]};
  books.push(b);
  try{
   openBook(b);
@@ -324,7 +377,7 @@ for(const side of ['left','right']){
  const ctx=c.getContext('2d');surfaces[side]={sheet,c,ctx};
 }
 function pageNum(side){return index+(side==='right'?0:1)}
-function strokes(side){const p=book.pages[pageNum(side)];if(!Array.isArray(p.strokes))p.strokes=[];return p.strokes}
+function strokes(side){const p=book.pages[pageNum(side)]||{};if(!Array.isArray(p.strokes))p.strokes=[];return p.strokes}
 function snapshot(){return JSON.stringify([strokes('right'),strokes('left')])}
 function remember(){if(!book)return;const k=index;(undoStacks[k]??=[]).push(snapshot());if(undoStacks[k].length>80)undoStacks[k].shift();redoStacks[k]=[]}
 function restore(raw){const a=JSON.parse(raw);book.pages[index].strokes=a[0];book.pages[index+1].strokes=a[1];paintAll();persist()}
@@ -383,7 +436,7 @@ for(const [side,o] of Object.entries(surfaces)){
 }
 $('undoInk').onclick=()=>{const a=undoStacks[index];if(!a?.length)return;(redoStacks[index]??=[]).push(snapshot());restore(a.pop())};
 $('redoInk').onclick=()=>{const a=redoStacks[index];if(!a?.length)return;(undoStacks[index]??=[]).push(snapshot());restore(a.pop())};
-function boxes(side){const p=book.pages[pageNum(side)];if(!Array.isArray(p.boxes))p.boxes=p.text?[{x:8,y:4,w:84,value:p.text}]:[];return p.boxes}
+function boxes(side){const p=book.pages[pageNum(side)]||{};if(!Array.isArray(p.boxes))p.boxes=p.text?[{x:8,y:4,w:84,value:p.text}]:[];return p.boxes}
 
 let handTarget=null,lastBoxSide='right';
 function mountBox(side,b,focus=false){
@@ -986,16 +1039,22 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){close
  search.setAttribute('aria-label','חיפוש בטקסט המוקלד ובנושאים');
 })();
 </script><script>
-function reorderSpreads46(b,from,to){
- const n=b.pages.length;if(n%2||from%2||to%2||from<0||to<0||from>=n||to>=n)return false;
+function reorderPage59(b,from,to){
+ const n=b?.pages?.length;
+ if(!Number.isInteger(n)||!Number.isInteger(from)||!Number.isInteger(to)||from<0||to<0||from>=n||to>=n||from===to)return null;
  const order=Array.from({length:n},(_,i)=>i);
- const moved=order.splice(from,2);order.splice(to,0,...moved);
- const old=b.pages.slice();b.pages=order.map(i=>old[i]);
- const map=new Map(order.map((v,i)=>[v,i]));
- for(const key of ['topics42','marks43'])if(Array.isArray(b[key]))b[key].forEach(x=>{if(x&&map.has(x.page))x.page=map.get(x.page)});
- const previous=Number.isInteger(b.lastSpread41)?b.lastSpread41:0;
- if(map.has(previous))b.lastSpread41=map.get(previous);
- return true;
+ order.splice(to,0,order.splice(from,1)[0]);
+ const map=new Map(order.map((old,i)=>[old,i]));
+ const pages=order.map(i=>b.pages[i]);
+ const refs=[];
+ for(const key of ['topics42','marks43'])if(Array.isArray(b[key]))for(const x of b[key]){
+  if(x&&Number.isInteger(x.page)&&x.page>=0&&x.page<n)refs.push([x,map.get(x.page)]);
+ }
+ const oldIndex=Number.isInteger(b.lastSpread41)?b.lastSpread41:0;
+ b.pages=pages;for(const [x,p] of refs)x.page=p;
+ const visible=map.get(Math.max(0,Math.min(n-1,oldIndex)));
+ b.lastSpread41=visible-visible%2;
+ return {from,to,visible};
 }
 (function(){
  const $=id=>document.getElementById(id),panel=$('pagesPanel46'),toggle=$('pages46');
@@ -1003,13 +1062,27 @@ function reorderSpreads46(b,from,to){
  function close(){panel.hidden=true;toggle.setAttribute('aria-expanded','false')}
  function render(){
   const b=current(),list=$('pagesList46');list.replaceChildren();if(!b)return;
-  for(let i=0;i<b.pages.length;i+=2){
+  for(let i=0;i<b.pages.length;i++){
    const li=document.createElement('li'),label=document.createElement('span');label.className='pairName46';
-   label.textContent='עמודים '+(i+1)+'-'+(i+2)+(i===b.lastSpread41?' • פתוחים':'');li.append(label);
-   for(const [delta,name] of [[-2,'העברה למעלה'],[2,'העברה למטה']]){
-    const btn=document.createElement('button');btn.type='button';btn.textContent=name;btn.disabled=i+delta<0||i+delta>=b.pages.length;
-    btn.onclick=()=>{if(current()!==b)return;save();const oldIndex=b.lastSpread41||0;if(!reorderSpreads46(b,i,i+delta))return;const ok=save();show();render();$('pagesStatus46').textContent=ok?'הסדר נשמר':'הסדר השתנה - השמירה בדפדפן אינה זמינה'};li.append(btn);
-   }list.append(li);
+   const p=b.pages[i];
+   const preview=(p.directText||p.text||(Array.isArray(p.boxes)?p.boxes.map(x=>x.value||'').join(' '):'')).trim().replace(/\\s+/g,' ').slice(0,45);
+   label.textContent='עמוד '+(i+1)+(i===index?' • ראשון בתצוגה':i===index+1?' • שני בתצוגה':'')+(preview?' - '+preview:'');
+   li.append(label);
+   for(const [delta,name] of [[-1,'↑'],[1,'↓']]){
+    const btn=document.createElement('button');btn.type='button';btn.textContent=name;
+    btn.setAttribute('aria-label',(delta<0?'העברת עמוד ':'העברת עמוד ')+(i+1)+(delta<0?' למעלה':' למטה'));
+    btn.disabled=i+delta<0||i+delta>=b.pages.length;
+    btn.onclick=()=>{
+     if(current()!==b)return;
+     if(!save()){$('pagesStatus46').textContent='לא התקבל אישור שמירה. לא שינינו את הסדר.';return}
+     const result=reorderPage59(b,i,i+delta);if(!result)return;
+     undoStacks={};redoStacks={};
+     const ok=save();
+     go(b.lastSpread41);render();
+     $('pagesStatus46').textContent=ok?'עמוד '+(i+1)+' עבר למקום '+(result.to+1)+'. הסדר נשמר.':'הסדר השתנה אך לא התקבל אישור שמירה. גבי את המחברת.';
+    };li.append(btn);
+   }
+   list.append(li);
   }
  }
  toggle.onclick=()=>{if(panel.hidden){for(const [p,t] of [['marksPanel43','marks43'],['topicsPanel42','topics42'],['subjectMenu41','subjects41']]){const el=$(p),btn=$(t);if(el)el.hidden=true;if(btn)btn.setAttribute('aria-expanded','false')}panel.hidden=false;toggle.setAttribute('aria-expanded','true');$('pagesStatus46').textContent='';render()}else close()};
@@ -1018,4 +1091,547 @@ function reorderSpreads46(b,from,to){
  const oldGo=go;go=function(i){oldGo(i);if(!panel.hidden)render()};
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){close();toggle.focus()}});
 })();
-</script></body></html>
+</script><script>
+(()=>{
+ const sc=document.getElementById('scroll'), button=document.getElementById('lock56');
+ let locked=true;
+ function apply(){button.setAttribute('aria-pressed',String(locked));button.textContent=locked?'🔒 דף נעול':'🔓 גלילה חופשית'}
+ button.addEventListener('click',()=>{locked=!locked;apply()});
+ function isPencil(e){return Array.from(e.touches).some(t=>t.touchType==='stylus')}
+ sc.addEventListener('touchmove',e=>{
+   if(!locked||e.touches.length!==1||isPencil(e)||e.target.closest('textarea,input,button,[contenteditable="true"]')&&tool==='text')return;
+   e.preventDefault();
+ },{capture:true,passive:false});
+ apply();
+})();
+</script><script>
+(()=>{
+ const ed=document.getElementById('editor'),btn=document.getElementById('layout57');
+ function sync(){
+  if(!book){ed.classList.remove('vertical57');return}
+  const v=book.layout57==='vertical';
+  ed.classList.toggle('vertical57',v);
+  btn.setAttribute('aria-pressed',String(v));
+  btn.textContent=v?'מעבר לספירלה':'מחברת גלילה למטה';
+ }
+ btn.addEventListener('click',()=>{
+  if(!book)return;
+  save();
+  book.layout57=book.layout57==='vertical'?'spiral':'vertical';
+  sync();persist();
+  document.getElementById('scroll').scrollTop=0;
+ });
+ const priorOpen=openBook;openBook=function(b){priorOpen(b);sync()};
+ const priorShow=show;show=function(){priorShow();sync()};
+})();
+</script><script>
+(()=>{
+ const $p=id=>document.getElementById(id);
+ const panel=$p('paperPanel58'),toggle=$p('paper58');
+ const types=new Set(['plain','lines','grid','dots']);
+ const defaults={type:'lines',color:'#fffdfb',gap:36};
+ function normalized(p){
+  const x=p?.paper58||{};
+  return {type:types.has(x.type)?x.type:defaults.type,color:/^#[0-9a-f]{6}$/i.test(x.color||'')?x.color:defaults.color,gap:Math.max(18,Math.min(64,Number(x.gap)||36))};
+ }
+ function applyPage(side){
+  if(!book)return;
+  const p=book.pages[pageNum(side)];if(!p)return;
+  const a=normalized(p),el=document.querySelector('.sheet.'+side);
+  el.style.backgroundColor=a.color;
+  const line='#b9aec9';
+  if(a.type==='plain')el.style.backgroundImage='none';
+  else if(a.type==='lines')el.style.backgroundImage=`repeating-linear-gradient(to bottom,transparent 0px,transparent ${a.gap-1}px,${line} ${a.gap-1}px,${line} ${a.gap}px)`;
+  else if(a.type==='grid')el.style.backgroundImage=`repeating-linear-gradient(to right,transparent 0px,transparent ${a.gap-1}px,${line} ${a.gap-1}px,${line} ${a.gap}px),repeating-linear-gradient(to bottom,transparent 0px,transparent ${a.gap-1}px,${line} ${a.gap-1}px,${line} ${a.gap}px)`;
+  else {el.style.backgroundImage=`radial-gradient(circle,${line} 1px,transparent 1.3px)`;el.style.backgroundSize=`${a.gap}px ${a.gap}px`;}
+  if(a.type!=='dots')el.style.backgroundSize='auto';
+ }
+ function load(){
+  if(!book)return;
+  const target=$p('paperTarget58').value;
+  const a=target==='all'?defaults:normalized(book.pages[pageNum(target)]);
+  $p('paperType58').value=a.type;$p('paperColor58').value=a.color;$p('paperGap58').value=a.gap;$p('paperGapValue58').textContent=a.gap;
+  for(const [side,label] of [['right','ראשון'],['left','שני']]){
+   const option=$p('paperTarget58').querySelector('option[value="'+side+'"]');
+   option.textContent='דף '+(pageNum(side)+1)+' בתצוגה';
+  }
+ }
+ $p('paperGap58').addEventListener('input',()=>$p('paperGapValue58').textContent=$p('paperGap58').value);
+ $p('paperTarget58').addEventListener('change',load);
+ toggle.addEventListener('click',()=>{
+  if(!book)return;
+  panel.hidden=!panel.hidden;toggle.setAttribute('aria-expanded',String(!panel.hidden));
+  if(!panel.hidden){load();$p('paperStatus58').textContent='';}
+ });
+ $p('paperClose58').addEventListener('click',()=>{panel.hidden=true;toggle.setAttribute('aria-expanded','false')});
+ $p('paperApply58').addEventListener('click',()=>{
+  if(!book)return;
+  const target=$p('paperTarget58').value;
+  const a={type:$p('paperType58').value,color:$p('paperColor58').value,gap:Number($p('paperGap58').value)};
+  const indices=target==='all'?book.pages.map((_,i)=>i):[pageNum(target)];
+  indices.forEach(i=>{if(book.pages[i])book.pages[i].paper58={...a}});
+  applyPage('right');applyPage('left');
+  const ok=save();
+  $p('paperStatus58').textContent=ok?'הרקע נשמר. הכתיבה נשארת במקומה.':'הרקע השתנה, אבל לא התקבל אישור שמירה. גבי את המחברת.';
+ });
+ const priorShow=show;show=function(){priorShow();if(book){applyPage('right');applyPage('left');if(!panel.hidden)load()}};
+ const priorOpen=openBook;openBook=function(b){panel.hidden=true;toggle.setAttribute('aria-expanded','false');priorOpen(b)};
+})();
+</script>
+<script>
+(()=>{
+ const sc=document.getElementById('scroll'),ed=document.getElementById('editor');
+ const stream=document.createElement('div');stream.id='scrollStream';sc.append(stream);
+ const ns='http://www.w3.org/2000/svg';
+ let shownBook=null, shownPages=[], undo=[],redo=[],active=null;
+ const isVertical=()=>!!book&&book.layout57==='vertical';
+ const svgEl=(tag,attrs)=>{const el=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v);return el};
+ function paper(el,p){
+  const a=p.paper58||{},gap=Math.max(18,Math.min(64,Number(a.gap)||36)),c='#b9aec9';
+  el.style.backgroundColor=/^#[0-9a-f]{6}$/i.test(a.color||'')?a.color:'#fffdfb';
+  if(a.type==='plain')el.style.backgroundImage='none';
+  else if(a.type==='grid')el.style.backgroundImage=`repeating-linear-gradient(to right,transparent 0 ${gap-1}px,${c} ${gap-1}px ${gap}px),repeating-linear-gradient(to bottom,transparent 0 ${gap-1}px,${c} ${gap-1}px ${gap}px)`;
+  else if(a.type==='dots'){el.style.backgroundImage=`radial-gradient(circle,${c} 1px,transparent 1.3px)`;el.style.backgroundSize=`${gap}px ${gap}px`}
+  else el.style.backgroundImage=`repeating-linear-gradient(to bottom,transparent 0 ${gap-1}px,${c} ${gap-1}px ${gap}px)`;
+ }
+ function paint(svg,p){
+  svg.replaceChildren();
+  for(const st of p.strokes||[]){
+   const pts=st.pts||[];if(!pts.length)continue;
+   const attrs={fill:'none',stroke:st.color||'#302936','stroke-linecap':'round','stroke-linejoin':'round',opacity:st.tool==='high'?'.3':'1'};
+   const width=Number(st.width)||2;
+   if(pts.length===1){svg.append(svgEl('circle',{cx:pts[0][0],cy:pts[0][1],r:Math.max(.5,width/2),fill:st.color||'#302936',opacity:attrs.opacity}));continue}
+   if(st.penType==='fountain'&&st.tool!=='high'){
+    for(let i=1;i<pts.length;i++)svg.append(svgEl('path',{...attrs,'stroke-width':width*(.55+(pts[i][2]??.5)*1.4),d:`M ${pts[i-1][0]} ${pts[i-1][1]} L ${pts[i][0]} ${pts[i][1]}`}));
+   }else{
+    const factor=st.tool==='high'?1:st.penType==='felt'?1.25:.85;
+    svg.append(svgEl('path',{...attrs,'stroke-width':width*factor,d:pts.map((q,i)=>(i?'L':'M')+' '+q[0]+' '+q[1]).join(' ')}));
+   }
+  }
+ }
+ function snapshot(){if(!book)return;undo.push(book.pages.map(p=>JSON.stringify(p.strokes||[])));if(undo.length>50)undo.shift();redo.length=0}
+ function restore(stack,other){if(!isVertical()||!stack.length)return;other.push(book.pages.map(p=>JSON.stringify(p.strokes||[])));const state=stack.pop();state.forEach((s,i)=>{if(book.pages[i])book.pages[i].strokes=JSON.parse(s)});save();render(true)}
+ function pos(e,el){const r=el.getBoundingClientRect();return [(e.clientX-r.left)*1200/r.width,(e.clientY-r.top)*2640/r.height]}
+ function erase(p,a,b){
+  const radius=Number(document.getElementById('eraserSize').value)||12;
+  const d=(q,x,y)=>{const dx=y[0]-x[0],dy=y[1]-x[1],l=dx*dx+dy*dy,t=l?Math.max(0,Math.min(1,((q[0]-x[0])*dx+(q[1]-x[1])*dy)/l)):0;return Math.hypot(q[0]-x[0]-t*dx,q[1]-x[1]-t*dy)};
+  p.strokes=(p.strokes||[]).flatMap(st=>{
+   const pts=st.pts||[],parts=[];let part=[];
+   const orient=(p,q,r)=>(q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0]);
+   const near=(x,y)=>{
+    const o1=orient(a,b,x),o2=orient(a,b,y),o3=orient(x,y,a),o4=orient(x,y,b);
+    const crosses=(o1*o2<0&&o3*o4<0)||d(x,a,b)<1e-7||d(y,a,b)<1e-7||d(a,x,y)<1e-7||d(b,x,y)<1e-7;
+    return crosses||Math.min(d(x,a,b),d(y,a,b),d(a,x,y),d(b,x,y))<=radius+(st.width||2)/2;
+   };
+   const hit=pts.length===1?near(pts[0],pts[0]):pts.some((q,i)=>i>0&&near(pts[i-1],q));
+   if(!hit)return [st];
+   if(tool==='strokeErase')return [];
+   const push=q=>{if(d(q,a,b)>radius+(st.width||2)/2)part.push(q);else if(part.length){parts.push(part);part=[]}};
+   if(pts.length===1)push(pts[0]);else for(let i=1;i<pts.length;i++){const x=pts[i-1],y=pts[i],n=Math.max(1,Math.ceil(Math.hypot(y[0]-x[0],y[1]-x[1])/3));if(i===1)push(x);for(let j=1;j<=n;j++)push([x[0]+(y[0]-x[0])*j/n,x[1]+(y[1]-x[1])*j/n,(x[2]??.5)+((y[2]??.5)-(x[2]??.5))*j/n])}
+   if(part.length)parts.push(part);
+   return parts.map(q=>({...st,pts:q}));
+  });
+ }
+ function makePage(p,i){
+  const el=document.createElement('article');el.className='streamPage'+(tool==='text'?'':' drawing');el.dataset.page=i;el.setAttribute('aria-label','דף במחברת');paper(el,p);
+  const notes=document.createElement('div');notes.className='streamNotes';notes.contentEditable=String(tool==='text');notes.dir='rtl';notes.style.fontFamily=p.font||'system-ui';notes.style.fontSize=(p.size||20)+'px';notes.textContent=p.directText??(p.boxes?.length?'':p.text||'');
+  notes.addEventListener('input',()=>{p.directText=notes.innerText;save()});el.append(notes);
+  for(const b of p.boxes||[]){
+   const ta=document.createElement('textarea');ta.className='streamBox';ta.dir='rtl';ta.readOnly=tool!=='text';ta.value=b.value||'';
+   const place=()=>{ta.style.left=(b.x??15)+'%';ta.style.top=(b.y??10)+'%';ta.style.width=(b.w??65)+'%';ta.style.height=(b.h??12)+'%';ta.style.fontFamily=b.font||'system-ui';ta.style.fontSize=(b.size||20)+'px'};place();
+   ta.addEventListener('input',()=>{b.value=ta.value;save()});
+   ta.addEventListener('pointerup',()=>{const r=el.getBoundingClientRect(),t=ta.getBoundingClientRect();b.w=t.width/r.width*100;b.h=t.height/r.height*100;save()});el.append(ta);
+  }
+  
+  for(const ph of p.photos29||[]){
+   if(!ph.src)continue;
+   const frame=document.createElement('div');frame.className='streamPhotoFrame';frame.dataset.photo='';
+   const img=document.createElement('img');img.className='streamPhoto';img.src=ph.src;img.alt='תמונה במחברת';img.draggable=false;frame.append(img);
+   const move=document.createElement('button'),resize=document.createElement('button'),del=document.createElement('button');
+   for(const [b,label,cls] of [[move,'הזזת תמונה','move'],[resize,'שינוי גודל תמונה','resize'],[del,'מחיקת תמונה','delete']]){b.type='button';b.className='photoControl '+cls;b.setAttribute('aria-label',label);frame.append(b)}
+   move.textContent='↔';resize.textContent='⤡';del.textContent='×';
+   const clamp=(v,min,max)=>Math.min(max,Math.max(min,v));
+   function place(){frame.style.left=ph.x+'%';frame.style.top=ph.y+'%';frame.style.width=ph.w+'%';frame.style.height=ph.h+'%'}
+   function drag(handle,kind){
+    let state=null;
+    handle.addEventListener('pointerdown',e=>{
+     if(e.button!==0)return;e.preventDefault();e.stopPropagation();
+     const r=el.getBoundingClientRect();if(!r.width||!r.height)return;
+     state={id:e.pointerId,x:e.clientX,y:e.clientY,ox:ph.x,oy:ph.y,ow:ph.w,oh:ph.h,r};
+     handle.setPointerCapture(e.pointerId);
+    });
+    handle.addEventListener('pointermove',e=>{
+     if(!state||state.id!==e.pointerId)return;e.preventDefault();e.stopPropagation();
+     const dx=(e.clientX-state.x)*100/state.r.width,dy=(e.clientY-state.y)*100/state.r.height;
+     if(kind==='move'){ph.x=clamp(state.ox+dx,0,100-state.ow);ph.y=clamp(state.oy+dy,0,100-state.oh)}
+     else{ph.w=clamp(state.ow+dx,8,100-state.ox);ph.h=clamp(state.oh+dy,5,100-state.oy)}
+     place();
+    });
+    const finish=e=>{if(!state||state.id!==e.pointerId)return;state=null;e.stopPropagation();save()};
+    handle.addEventListener('pointerup',finish);handle.addEventListener('pointercancel',finish);handle.addEventListener('lostpointercapture',finish);
+   }
+   drag(move,'move');drag(resize,'resize');
+   del.addEventListener('click',e=>{e.stopPropagation();const at=(p.photos29||[]).indexOf(ph);if(at<0)return;p.photos29.splice(at,1);frame.remove();save()});
+   frame.addEventListener('pointerdown',e=>e.stopPropagation());place();el.append(frame);
+  }
+
+  const svg=svgEl('svg',{class:'streamInk',viewBox:'0 0 1200 2640',preserveAspectRatio:'none','aria-hidden':'true'});el.append(svg);paint(svg,p);
+  el.addEventListener('pointerdown',e=>{
+   if(tool==='text'||e.button!==0||e.pointerType==='touch'||active)return;
+   e.preventDefault();e.stopPropagation();snapshot();const q=pos(e,el);
+   active={id:e.pointerId,el,p,svg,last:q,tool};el.setPointerCapture(e.pointerId);
+   if(tool==='erase'||tool==='strokeErase')erase(p,q,q);
+   else{const st={tool,penType:document.getElementById('penType').value,color:tool==='high'?highColor:document.getElementById('inkColor').value,width:tool==='high'?Number(document.getElementById('highSize').value)*1200/el.getBoundingClientRect().width:Number(document.getElementById('inkWidth').value),pts:[[...q,e.pressure||.5]]};(p.strokes??=[]).push(st);active.stroke=st;active.start=q;active.straight=tool==='high'&&document.getElementById('straightHigh').checked}
+   paint(svg,p);
+  });
+  el.addEventListener('pointermove',e=>{if(!active||active.id!==e.pointerId)return;e.preventDefault();const q=pos(e,el);if(active.tool==='erase'||active.tool==='strokeErase')erase(p,active.last,q);else if(active.straight)active.stroke.pts=[active.start,[q[0],active.start[1],e.pressure||.5]];else active.stroke.pts.push([...q,e.pressure||.5]);active.last=q;paint(svg,p)});
+  const finish=e=>{if(!active||active.id!==e.pointerId)return;active=null;save()};el.addEventListener('pointerup',finish);el.addEventListener('pointercancel',finish);el.addEventListener('lostpointercapture',finish);
+  return el;
+ }
+ function render(force=false){
+  if(!isVertical()){stream.style.display='none';shownBook=null;shownPages=[];return}
+  stream.style.display='flex';
+  stream.style.setProperty('--stream-zoom',String((parseFloat(document.getElementById('zoomValue').textContent)||100)/100));
+  if(shownBook!==book){undo.length=0;redo.length=0;active=null}
+  if(!force&&shownBook===book&&shownPages.length===book.pages.length&&shownPages.every((p,i)=>p===book.pages[i])){
+   [...stream.children].forEach((el,i)=>{paper(el,book.pages[i]);el.classList.toggle('drawing',tool!=='text');el.querySelectorAll('textarea').forEach(t=>t.readOnly=tool!=='text');el.querySelector('.streamNotes').contentEditable=String(tool==='text')});return;
+  }
+  const top=sc.scrollTop;stream.replaceChildren(...book.pages.map(makePage));shownBook=book;shownPages=book.pages.slice();sc.scrollTop=top;
+ }
+ const oldShow=show;show=function(){oldShow();render()};
+ const oldGo=go;go=function(i){oldGo(i);if(isVertical())requestAnimationFrame(()=>stream.children[i]?.scrollIntoView({block:'start'}))};
+ const oldSet=setTool;setTool=function(t){oldSet(t);render()};
+ for(const [id,stack,other] of [['undoInk',undo,redo],['redoInk',redo,undo]])document.getElementById(id).addEventListener('click',e=>{if(!isVertical())return;e.stopImmediatePropagation();restore(stack,other)},true);
+ const textButton=document.getElementById('newTextBox');textButton.addEventListener('click',e=>{if(!isVertical())return;e.stopImmediatePropagation();if(tool!=='text')setTool('text');const r=sc.getBoundingClientRect();const i=[...stream.children].findIndex(el=>el.getBoundingClientRect().bottom>r.top+20);const p=book.pages[Math.max(0,i)];(p.boxes??=[]).push({x:15,y:10,w:65,h:12,value:''});save();render(true);stream.children[Math.max(0,i)]?.querySelector('.streamBox:last-of-type')?.focus()},true);
+ window.softStudyStream={render,clearHistory(){undo.length=0;redo.length=0;active=null},get pageCount(){return stream.children.length}};
+})();
+</script>
+
+<style>
+#editor.vertical57 #scrollStream{width:calc(min(94%,760px) * var(--stream-zoom,1));max-width:none}
+#editor.vertical57 #scrollStream .streamPage.drawing{touch-action:pan-y pinch-zoom}
+#editor.vertical57 #scroll[data-writing-lock="true"] .streamPage.drawing{touch-action:none}
+#editor.vertical57 #scroll{overflow-x:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+#editor.vertical57 #scrollStream .streamNotes{line-height:1.85}
+</style>
+<script>
+(()=>{
+ const sc=document.getElementById('scroll'),btn=document.getElementById('lock56'),stream=document.getElementById('scrollStream');
+ let pencilActive=false;
+ function sync(){sc.dataset.writingLock=btn.getAttribute('aria-pressed')||'true'}
+ btn.addEventListener('click',sync);sync();
+ const stylus=t=>t.touchType==='stylus';
+ function block(e){
+  if(!sc.closest('#editor.vertical57'))return;
+  const touches=Array.from(e.touches);
+  if(touches.some(stylus))return;
+  const locked=sc.dataset.writingLock==='true';
+  const editable=e.target.closest('textarea,input,[contenteditable="true"]');
+  if(pencilActive||(locked&&!editable)){
+   if(e.cancelable)e.preventDefault();
+   e.stopImmediatePropagation();
+  }
+ }
+ sc.addEventListener('touchstart',block,{capture:true,passive:false});
+ sc.addEventListener('touchmove',block,{capture:true,passive:false});
+ sc.addEventListener('pointerdown',e=>{if(e.pointerType==='pen')pencilActive=true},true);
+ for(const name of ['pointerup','pointercancel'])sc.addEventListener(name,e=>{if(e.pointerType==='pen')pencilActive=false},true);
+ document.addEventListener('visibilitychange',()=>{if(document.hidden)pencilActive=false});
+ const z=document.getElementById('zoomValue');
+ new MutationObserver(()=>stream.style.setProperty('--stream-zoom',String((parseFloat(z.textContent)||100)/100))).observe(z,{childList:true,characterData:true,subtree:true});
+})();
+</script>
+
+<style>
+#editor[style*="display: block"]{display:flex!important;flex-direction:column;position:relative;height:100dvh;min-height:0;box-sizing:border-box;overflow:hidden}
+#editor>header,#editor>#tools,#editor>.nav,#editor>#thumbs,#editor>#zoomBar{flex:0 0 auto}
+#editor:not(.compact34)>header{max-height:15dvh;overflow:auto}
+#editor:not(.compact34)>#tools{max-height:22dvh;overflow:auto;overscroll-behavior:contain}
+#editor>#scroll{flex:1 1 0!important;height:auto!important;min-height:0!important;max-height:none!important;box-sizing:border-box}
+#editor.compact34{padding-bottom:calc(54px + env(safe-area-inset-bottom))}
+#editor.compact34>header{flex-shrink:0}
+#studyQuickBar{display:none;position:absolute;bottom:0;left:0;right:0;z-index:50;box-sizing:border-box;padding:5px 8px calc(5px + env(safe-area-inset-bottom));height:calc(54px + env(safe-area-inset-bottom));background:#fffafc;border-top:1px solid #eadce3;gap:5px;align-items:center;justify-content:space-around;direction:rtl}
+#editor.compact34 #studyQuickBar{display:flex}
+#studyQuickBar button{min-width:40px;min-height:38px;flex:1;max-width:90px;padding:4px 5px;font-size:14px;border:1px solid #d8becb;border-radius:9px;background:#fff;color:#563b58;white-space:nowrap}
+#studyQuickBar button.active{background:#ead1df;border-color:#a86f90}
+#editor.compact34 #scroll{padding-top:6px}
+#editor.compact34 header #home{max-width:95px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#editor.compact34 header #lock56{max-width:115px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:600px){#editor:not(.compact34)>header{max-height:18dvh}#editor:not(.compact34)>#tools{max-height:24dvh}#studyQuickBar button{font-size:12px;min-width:0}}
+</style>
+<script>
+(()=>{
+ const ed=document.getElementById('editor'),bar=document.createElement('nav');
+ bar.id='studyQuickBar';bar.setAttribute('aria-label','כלי כתיבה מהירים');
+ const items=[['pen','✎ עט','עט'],['high','מרקר','מרקר'],['erase','מחק','מחק'],['text','טקסט','טקסט'],['undoInk','↶','ביטול'],['redoInk','↷','החזרה'],['add','+ דף','דף חדש']];
+ for(const [id,label,title] of items){
+  const b=document.createElement('button');b.type='button';b.textContent=label;b.title=title;b.setAttribute('aria-label',title);
+  const original=id==='pen'||id==='high'||id==='erase'||id==='text'?document.querySelector('[data-tool="'+id+'"]'):document.getElementById(id);
+  if(!original)continue;
+  b.addEventListener('click',()=>original.click());
+  if(original.dataset.tool){const sync=()=>{b.classList.toggle('active',original.classList.contains('active'));b.setAttribute('aria-pressed',String(original.classList.contains('active')))};new MutationObserver(sync).observe(original,{attributes:true,attributeFilter:['class']});sync()}
+  bar.append(b);
+ }
+ ed.append(bar);
+})();
+</script>
+
+<script>
+(()=>{
+ const $=id=>document.getElementById(id),sc=$('scroll'),stream=$('scrollStream');
+ const vertical=()=>book?.layout57==='vertical';
+ function current(){
+  const pages=[...stream.children],r=sc.getBoundingClientRect();
+  if(!pages.length)return 0;
+  const y=r.top+r.height*.4;
+  let best=0,dist=Infinity;
+  pages.forEach((el,i)=>{const a=el.getBoundingClientRect(),d=y<a.top?a.top-y:y>a.bottom?y-a.bottom:0;if(d<dist){best=i;dist=d}});
+  return best;
+ }
+ const target=$('paperTarget58'),opt=target.querySelector('[value="right"]'),second=target.querySelector('[value="left"]');
+ const oldOpt=opt.textContent;
+ $('paper58').addEventListener('click',()=>{
+  if(!vertical())return;
+  second.hidden=true;second.disabled=true;opt.textContent='הדף שנמצא מולך';
+  if(target.value==='left')target.value='right';
+  if(!target.closest('section').hidden&&target.value!=='all'){
+   const a=book.pages[current()].paper58||{type:'lines',color:'#fffdfb',gap:36};
+   $('paperType58').value=a.type||'lines';$('paperColor58').value=a.color||'#fffdfb';$('paperGap58').value=a.gap||36;$('paperGapValue58').textContent=a.gap||36;
+  }
+ },true);
+ $('paperApply58').addEventListener('click',e=>{
+  if(!vertical())return;
+  e.stopImmediatePropagation();
+  const a={type:$('paperType58').value,color:$('paperColor58').value,gap:Number($('paperGap58').value)};
+  const indices=target.value==='all'?book.pages.map((_,i)=>i):[current()];
+  indices.forEach(i=>book.pages[i].paper58={...a});
+  window.softStudyStream.render();const ok=save();
+  $('paperStatus58').textContent=ok?'הרקע נשמר. הכתיבה נשארת במקומה.':'לא התקבל אישור שמירה. גבי את המחברת.';
+ },true);
+ const oldShow=show;show=function(){if(!vertical()){second.hidden=false;second.disabled=false;opt.textContent=oldOpt}oldShow()};
+ const file=$('photoFile29');
+ file.addEventListener('change',async e=>{
+  if(!vertical())return;
+  e.stopImmediatePropagation();
+  const f=file.files[0],b=book,i=current(),p=b.pages[i];file.value='';if(!f)return;
+  try{
+   const bmp=await createImageBitmap(f),c=document.createElement('canvas'),scale=Math.min(1,1200/bmp.width,1800/bmp.height);
+   c.width=Math.max(1,Math.round(bmp.width*scale));c.height=Math.max(1,Math.round(bmp.height*scale));c.getContext('2d').drawImage(bmp,0,0,c.width,c.height);bmp.close();
+   const w=45,h=Math.min(45,w*c.height/c.width*1200/2640);
+   (p.photos29??=[]).push({src:c.toDataURL('image/jpeg',.82),x:20,y:15,w,h});
+   if(book===b){window.softStudyStream.render(true);save()}else persist();
+  }catch(err){$('message').textContent='לא ניתן להוסיף את התמונה הזו'}
+ },true);
+})();
+</script>
+
+<style>
+#streamPagesNext{display:none}
+#editor.vertical57 #streamPagesNext{display:inline-block}
+#editor.vertical57 #pages46{display:none}
+#streamPagesPanel{position:absolute;z-index:90;inset:8px 8px auto auto;width:min(340px,92%);max-height:75%;overflow:auto;background:#fffafd;border:1px solid #cbb9d0;border-radius:14px;padding:12px;box-shadow:0 8px 24px #49334d33;direction:rtl}
+#streamPagesPanel[hidden]{display:none}
+#streamPagesPanel ol{list-style:none;padding:0;margin:8px 0}
+#streamPagesPanel li{display:flex;align-items:center;gap:5px;border-bottom:1px solid #eee5ef;padding:6px 0}
+#streamPagesPanel li.current{background:#f1e6f4}
+#streamPagesPanel .pageJump{flex:1;min-width:0;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#streamPagesPanel button{min-height:34px}
+</style>
+<section id="streamPagesPanel" hidden aria-label="דפי מחברת הגלילה">
+ <strong>דפים במחברת</strong>
+ <button id="streamPagesClose" type="button">סגירה</button><button id="streamPagesUndo" type="button" disabled>ביטול שינוי בדפים</button>
+ <p id="streamPagesStatus" role="status"></p>
+ <ol id="streamPagesList"></ol>
+</section>
+<script>
+(()=>{
+ const $=id=>document.getElementById(id),sc=$('scroll'),stream=$('scrollStream');
+ const panel=$('streamPagesPanel'),toggle=$('streamPagesNext'),list=$('streamPagesList'),status=$('streamPagesStatus');let structuralUndo=null,structuralBook=null;
+ const vertical=()=>book?.layout57==='vertical';
+ function visiblePage(){
+  const pages=[...stream.children],r=sc.getBoundingClientRect(),mid=r.top+r.height*.42;
+  if(!pages.length)return 0;
+  let best=0,dist=Infinity;
+  pages.forEach((el,i)=>{const q=el.getBoundingClientRect();const d=mid<q.top?q.top-mid:mid>q.bottom?mid-q.bottom:0;if(d<dist){dist=d;best=i}});
+  return best;
+ }
+ function jump(i,behavior='auto'){
+  const el=stream.children[i];if(!el)return;
+  const r=sc.getBoundingClientRect(),q=el.getBoundingClientRect();
+  sc.scrollTo({top:sc.scrollTop+q.top-r.top-8,behavior});
+ }
+ function close(){panel.hidden=true;toggle.setAttribute('aria-expanded','false')}
+ function capture(b){return JSON.stringify({pages:b.pages,topics42:b.topics42,marks43:b.marks43,lastSpread41:b.lastSpread41})}
+ function restoreData(b,raw){const d=JSON.parse(raw);b.pages=d.pages;for(const k of ['topics42','marks43','lastSpread41']){if(k in d)b[k]=d[k];else delete b[k]}}
+ function history(b,operation){structuralBook=b;structuralUndo=operation;$('streamPagesUndo').disabled=false;window.softStudyStream.clearHistory()}
+ function clearStructuralHistory(){structuralUndo=null;structuralBook=null;$('streamPagesUndo').disabled=true}
+ function applyStructuralUndo(b,op){
+  if(op.kind==='insert'){
+   const at=b.pages.indexOf(op.page);
+   if(at<0||JSON.stringify(op.page)!==op.initial)return false;
+   shiftRefs(b,at,-1);b.pages.splice(at,1);return true;
+  }
+  if(op.kind==='delete'){
+   const anchor=op.after?b.pages.indexOf(op.after):b.pages.indexOf(op.before);
+   if(anchor<0)return false;
+   const at=op.after?anchor+1:anchor;shiftRefs(b,at,1);b.pages.splice(at,0,op.page);
+   for(const [key,entries] of Object.entries(op.refs))for(const [position,ref] of entries)b[key].splice(Math.min(position,b[key].length),0,ref);
+   return true;
+  }
+  return false;
+ }
+ function removedRefs(b,at){const result={};for(const key of ['topics42','marks43'])if(Array.isArray(b[key])){result[key]=[];b[key].forEach((ref,i)=>{if(ref?.page===at)result[key].push([i,JSON.parse(JSON.stringify(ref))])})}return result}
+
+ function freshPageId(pages){const used=new Set(pages.map(p=>p.streamId61).filter(Boolean));let id;do{id=globalThis.crypto?.randomUUID?.()||'p'+Date.now().toString(36)+Math.random().toString(36).slice(2)}while(used.has(id));return id}
+ function shiftRefs(b,at,delta){for(const k of ['topics42','marks43'])if(Array.isArray(b[k])){if(delta<0)b[k]=b[k].filter(x=>x?.page!==at);for(const x of b[k])if(Number.isInteger(x?.page)&&x.page>=at+(delta>0?0:1))x.page+=delta}}
+ function refresh(at){window.softStudyStream.render(true);jump(at);renderPanel()}
+ function insert(i,duplicate){const b=book;if(!save()){status.textContent='השמירה לא אושרה - לא נוסף דף';return}const at=i+1;const page=duplicate?JSON.parse(JSON.stringify(b.pages[i])):{text:''};page.streamId61=freshPageId(b.pages);shiftRefs(b,at,1);b.pages.splice(at,0,page);const initial=JSON.stringify(page);const ok=save();history(b,{kind:'insert',page,initial});refresh(at);status.textContent=ok?(duplicate?'הדף שוכפל ונשמר':'נוסף דף ונשמר'):'הדף נוסף, אך השמירה לא אושרה - מומלץ לגבות'}
+ function remove(i){const b=book;if(b.pages.length<=1){status.textContent='חייב להישאר לפחות דף אחד';return}if(!save()){status.textContent='השמירה לא אושרה - הדף לא נמחק';return}const op={kind:'delete',page:b.pages[i],after:b.pages[i-1]||null,refs:removedRefs(b,i)};if(i===0)op.before=b.pages[1];shiftRefs(b,i,-1);b.pages.splice(i,1);const ok=save();history(b,op);refresh(Math.min(i,b.pages.length-1));status.textContent=ok?'הדף נמחק ונשמר - אפשר לבטל':'הדף נמחק, אך השמירה לא אושרה - אפשר לבטל'}
+ $('streamPagesUndo').addEventListener('click',()=>{if(!structuralUndo||structuralBook!==book)return;if(!save()){status.textContent='השמירה לא אושרה - הביטול לא בוצע';return}if(!applyStructuralUndo(book,structuralUndo)){status.textContent='אי אפשר לבטל בבטחה: הדף שנוסף כבר השתנה או שהסדר השתנה. התוכן הקיים נשמר.';clearStructuralHistory();return}clearStructuralHistory();window.softStudyStream.clearHistory();const ok=save();refresh(Math.min(visiblePage(),book.pages.length-1));status.textContent=ok?'השינוי בדפים בוטל ונשמר':'הביטול בוצע, אך השמירה לא אושרה'});
+ function renderPanel(){
+  if(!vertical())return;const b=book,current=visiblePage();list.replaceChildren();
+  b.pages.forEach((p,i)=>{
+   const li=document.createElement('li');if(i===current)li.className='current';
+   const jumpBtn=document.createElement('button');jumpBtn.type='button';jumpBtn.className='pageJump';
+   const preview=String(p.directText||p.text||(p.boxes||[]).map(x=>x.value||'').join(' ')).replace(/\s+/g,' ').trim().slice(0,36);
+   jumpBtn.textContent='דף '+(i+1)+(preview?' - '+preview:'');
+   if(i===current)jumpBtn.setAttribute('aria-current','page');
+   jumpBtn.addEventListener('click',()=>{jump(i);close()});li.append(jumpBtn);
+   for(const [d,label] of [[-1,'למעלה'],[1,'למטה']]){
+    const btn=document.createElement('button');btn.type='button';btn.textContent=d<0?'↑':'↓';btn.disabled=i+d<0||i+d>=b.pages.length;
+    btn.setAttribute('aria-label','העברת דף '+(i+1)+' '+label);
+    btn.addEventListener('click',()=>{
+     if(!save()){status.textContent='לא התקבל אישור שמירה, הסדר לא שונה.';return}
+     const result=reorderPage59(b,i,i+d);if(!result)return;
+     clearStructuralHistory();window.softStudyStream.clearHistory();const ok=save();window.softStudyStream.render(true);jump(result.to);renderPanel();
+     status.textContent=ok?'הדף הועבר למקום '+(result.to+1)+' והסדר נשמר.':'הסדר השתנה, אך השמירה לא אושרה. כדאי לגבות את המחברת.';
+    });li.append(btn);
+   }
+   for(const [label,action] of [['+ דף',()=>insert(i,false)],['שכפול',()=>insert(i,true)]]){
+    const btn=document.createElement('button');btn.type='button';btn.textContent=label;btn.addEventListener('click',action);li.append(btn);
+   }
+   const del=document.createElement('button');del.type='button';del.textContent='מחיקה';del.disabled=b.pages.length<=1;
+   del.addEventListener('click',()=>{if(del.dataset.confirm==='yes'){remove(i)}else{del.dataset.confirm='yes';del.textContent='אישור מחיקה';status.textContent='לחצי שוב על אישור מחיקה כדי למחוק את הדף';setTimeout(()=>{if(del.isConnected){delete del.dataset.confirm;del.textContent='מחיקה'}},6000)}});li.append(del);
+   list.append(li);
+  });
+ }
+ toggle.addEventListener('click',()=>{if(!vertical())return;if(panel.hidden){panel.hidden=false;toggle.setAttribute('aria-expanded','true');status.textContent='';renderPanel()}else close()});
+ $('streamPagesClose').addEventListener('click',close);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!panel.hidden){close();toggle.focus()}});
+ const previousOpen=openBook;openBook=function(b){close();if(structuralBook!==b){clearStructuralHistory()}previousOpen(b)};
+})();
+</script>
+
+<script>
+(()=>{
+ const sc=document.getElementById('scroll'),stream=document.getElementById('scrollStream');
+ const counter=document.getElementById('counter'),prev=document.getElementById('prev'),next=document.getElementById('next');
+ let activeBook=null,suspended=true,frame=0,timer=0;
+ const vertical=()=>activeBook===book&&book?.layout57==='vertical';
+ function freshId(used){
+  let id;
+  do{id=globalThis.crypto?.randomUUID?.()||'p'+Date.now().toString(36)+Math.random().toString(36).slice(2)}while(used.has(id));
+  used.add(id);return id;
+ }
+ function ensureIds(b){
+  const used=new Set();let changed=false;
+  for(const p of b.pages){if(typeof p.streamId61!=='string'||!p.streamId61||used.has(p.streamId61)){p.streamId61=freshId(used);changed=true}else used.add(p.streamId61)}
+  return changed;
+ }
+ function anchorFromMetrics(metrics,edge){
+  let selected=null;
+  for(const m of metrics){if(m.top<=edge)selected=m;else{if(!selected)selected=m;break}}
+  if(!selected)return null;
+  return {index:selected.index,fraction:Math.max(0,Math.min(1,(edge-selected.top)/Math.max(1,selected.height)))};
+ }
+ function measure(){
+  if(!vertical())return null;
+  const edge=sc.getBoundingClientRect().top+12,metrics=[];
+  for(let i=0;i<stream.children.length;i++){
+   const r=stream.children[i].getBoundingClientRect();metrics.push({index:i,top:r.top,height:r.height});
+   if(r.top>edge)break;
+  }
+  const a=anchorFromMetrics(metrics,edge);
+  if(!a||!book.pages[a.index])return null;
+  return {id:book.pages[a.index].streamId61,index:a.index,fraction:a.fraction};
+ }
+ function targetScrollTop(current,containerTop,pageTop,pageHeight,fraction){
+  return current+pageTop-containerTop-12+Math.max(0,Math.min(1,fraction))*pageHeight;
+ }
+ function same(a,b){return !!a&&!!b&&a.id===b.id&&Math.abs(a.fraction-b.fraction)<.002}
+ function update(){
+  const pos=measure();if(!pos)return;
+  counter.textContent='דף '+(pos.index+1)+' מתוך '+book.pages.length;
+  prev.disabled=pos.index===0;next.disabled=pos.index===book.pages.length-1;
+  return pos;
+ }
+ function record(flush=false){
+  if(suspended||!vertical())return;
+  const idsChanged=ensureIds(book);const pos=update();if(!pos){if(idsChanged)persist();return}
+  const value={id:pos.id,fraction:pos.fraction};
+  if(idsChanged||!same(book.lastStream61,value))book.lastStream61=value;
+  if(flush)persist();
+ }
+ function schedule(){
+  if(suspended||!vertical())return;
+  if(!frame)frame=requestAnimationFrame(()=>{frame=0;update()});
+  clearTimeout(timer);timer=setTimeout(record,500);
+ }
+ function restore(b){
+  if(!vertical()||book!==b)return;
+  const saved=b.lastStream61;
+  let i=saved?b.pages.findIndex(p=>p.streamId61===saved.id):-1;
+  if(i<0)i=Math.max(0,Math.min(b.pages.length-1,b.lastSpread41||0));
+  const el=stream.children[i];
+  if(el){const r=el.getBoundingClientRect(),c=sc.getBoundingClientRect();
+   sc.scrollTop=targetScrollTop(sc.scrollTop,c.top,r.top,r.height,i>=0&&saved?.id===b.pages[i].streamId61?saved.fraction||0:0);
+  }
+  suspended=false;update();
+ }
+ const previousOpen=openBook;
+ openBook=function(b){
+  if(vertical())record(true);
+  clearTimeout(timer);if(frame)cancelAnimationFrame(frame);frame=0;suspended=true;activeBook=null;
+  previousOpen(b);
+  if(b.layout57!=='vertical')return;
+  activeBook=b;if(ensureIds(b))persist();
+  requestAnimationFrame(()=>requestAnimationFrame(()=>restore(b)));
+ };
+ sc.addEventListener('scroll',schedule,{passive:true});
+ document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden')record(true)});
+ window.addEventListener('pagehide',()=>record(true));
+ function navigate(e,delta){
+  if(!vertical())return;
+  e.preventDefault();e.stopImmediatePropagation();
+  const pos=measure();if(!pos)return;
+  const i=Math.max(0,Math.min(book.pages.length-1,pos.index+delta)),el=stream.children[i];if(!el)return;
+  const r=el.getBoundingClientRect(),c=sc.getBoundingClientRect();
+  sc.scrollTop=targetScrollTop(sc.scrollTop,c.top,r.top,r.height,0);schedule();
+ }
+ prev.addEventListener('click',e=>navigate(e,-1),true);
+ next.addEventListener('click',e=>navigate(e,1),true);
+})();
+</script>
+
+<style id="layoutFix62">
+html,body{margin:0;min-height:100%}
+body:has(#editor[style*="display: block"]){height:100dvh;overflow:hidden}
+body:has(#editor[style*="display: block"]) #diagnostic35{display:none!important}
+#editor[style*="display: block"]{display:flex!important;flex-direction:column;width:100%;height:100dvh;min-height:0;overflow:hidden;padding:0;box-sizing:border-box}
+#editor[style*="display: block"]>header{position:relative;top:auto;flex:0 0 auto;min-height:0;max-height:13dvh;overflow:auto;padding:4px 8px;gap:5px}
+#editor[style*="display: block"]>#tools{position:relative;top:auto;flex:0 0 auto;min-height:0;max-height:17dvh;overflow:auto;overscroll-behavior:contain;padding:4px 6px}
+#editor[style*="display: block"]>#thumbs,#editor[style*="display: block"]>.nav,#editor[style*="display: block"]>#zoomBar{flex:0 0 auto;min-height:0;padding:3px 6px}
+#editor[style*="display: block"]>#scroll{flex:1 1 0!important;height:0!important;min-height:0!important;max-height:none!important;overflow:auto!important;padding-bottom:24px}
+#editor.compact34{padding-bottom:calc(54px + env(safe-area-inset-bottom))!important}
+#editor.compact34>#scroll{padding-bottom:12px}
+#editor.compact34>#studyQuickBar{position:absolute;bottom:0;left:0;right:0;z-index:50}
+#editor.compact34>header{max-height:none!important;overflow:hidden!important}
+@media (orientation:landscape) and (max-height:900px){#editor:not(.compact34)>#thumbs{display:none}#editor:not(.compact34)>.nav,#editor:not(.compact34)>#zoomBar{padding:2px 6px}#editor:not(.compact34)>#tools{max-height:14dvh}}
+</style>
+<script>
+(()=>{const ed=document.getElementById('editor'),btn=document.getElementById('compact34');
+function compactDefault(){if(matchMedia('(orientation: landscape) and (max-height: 900px)').matches&&!ed.classList.contains('compact34'))btn.click()}
+const oldOpen=openBook;openBook=function(...args){const result=oldOpen.apply(this,args);compactDefault();return result};
+})();
+</script>
+</body></html>
